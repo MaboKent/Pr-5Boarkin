@@ -1,0 +1,62 @@
+C:\Users\user\source\repos\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe.config
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\UserRegistrationApp.pdb
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\EntityFramework.dll
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\HashPasswords.dll
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\HashPasswords.pdb
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\EntityFramework.xml
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\user\source\repos\UserRegistrationApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\user\source\repos\UserRegistrationApp\obj\Debug\UserRegi.F5903223.Up2Date
+C:\Users\user\source\repos\UserRegistrationApp\obj\Debug\UserRegistrationApp.exe
+C:\Users\user\source\repos\UserRegistrationApp\obj\Debug\UserRegistrationApp.pdb
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe.config
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.pdb
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.dll
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\HashPasswords.dll
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\HashPasswords.pdb
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.xml
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.AssemblyReference.cache
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.exe.config
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.CoreCompileInputs.cache
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegi.F5903223.Up2Date
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.exe
+C:\Users\romaxa\source\repos\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.pdb
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe.config
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.pdb
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.dll
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\HashPasswords.dll
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\HashPasswords.pdb
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.xml
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.AssemblyReference.cache
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.exe.config
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.CoreCompileInputs.cache
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegi.F5903223.Up2Date
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.exe
+C:\Users\ngdd\Desktop\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.pdb
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.AssemblyReference.cache
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.csproj.CoreCompileInputs.cache
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.exe
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegistrationApp.pdb
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe.config
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.exe
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\UserRegistrationApp.pdb
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.dll
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.dll
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\HashPasswords.dll
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\HashPasswords.pdb
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.xml
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\EntityFramework.SqlServer.xml
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\bin\Debug\ru\EntityFramework.resources.dll
+C:\VS stud work\pr_5_rpm\UserRegistrationApp\obj\Debug\UserRegi.F5903223.Up2Date
